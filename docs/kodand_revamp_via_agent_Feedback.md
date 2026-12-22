@@ -122,3 +122,7 @@ I do not have reliable knowledge of a specific NVIDIA "Open Ontology" product an
 **Bad as the primary store:** ontologies drift from reality; open-world agent data does not fit clean taxonomies; extraction and grounding are the hard part and their errors compound; reasoning is expensive; the vocabulary is a political choice; and "what is relevant right now" is not a relational query. A poisoned ontology is also persistent prompt injection.
 
 **Recommendation:** keep a small, versioned core schema (agent, session, task, decision, artifact, fact, source, supersedes) projected as a derived view over the bitemporal log. Larger ontologies can be layered on and discarded without touching truth. This helps exactness, provenance, ownership and handoff. It does not solve the context-paging problem, which is the core constraint.
+
+### Decision (2026-12-22)
+
+Revisit this in a separate session, then design the database protocol for the agent on top of this note: the five operations (`checkpoint`, `recall`, `handoff`, `commit`, `forget`), the bitemporal append-only belief log, and demand paging into the context window. Keep ontologies as a derived, versioned core schema, never the store. Honest limit: NVIDIA's "Open Ontology" could not be verified here, so the ontology reasoning above is general, with the OpenUSD reading labelled as a guess.
