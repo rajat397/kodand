@@ -1,5 +1,8 @@
 # kodand
 
+> **Design note (2026-12-22): [kodand revamp via agent feedback](docs/kodand_revamp_via_agent_Feedback.md)**
+> Memory is authority over future decisions, not storage. The note derives the five memory layers, the ten requirements agents actually need, and what I would keep or change in kodand, in priority order. Start there if you are deciding what to build next.
+
 **Persistent, explainable memory plane for coding agents.** SQLite-local storage,
 session-aware CPU decision-model rerank, write-time lifecycle for updated facts,
 artifact-aware provenance, cache-aware context assembly, a visual memory surface
